@@ -1,0 +1,196 @@
+body{
+    background-color: white;
+    height: 100%;
+     
+}
+.calculator{
+    justify-content: center;
+    justify-items: center;
+    padding: 10px;
+    width: 90%;
+    max-width: 300px;
+    margin: auto;
+    box-shadow: 0 5px 20px yellow;
+    background-color: black;
+    border-radius: 10%;
+   
+    
+}
+h1{
+    text-align: center;
+    color: green;
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px;
+    gap: 0.5rem;
+    position: relative;
+    top: 3.5rem;
+    
+    
+}
+input{
+    display: flex;
+    justify-content: center;
+    height: 3.3rem;
+    width: 19rem;
+    text-align: right;
+    background-color: black;
+    border-radius: 1rem;
+    border: none, white;
+    font-size: 2rem;
+    text-align: right;
+    color: white;
+}
+.btn{
+    width: 4rem;
+    height: 4.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    background-color: rgb(17, 16, 16);
+    color: white;
+    border-radius: 40px;
+
+}
+#green{
+    color: green;
+    font-size: 3rem;
+}
+#red{
+    color: red;
+}
+#white{
+    color: white;
+    background-color: green;
+}
+
+/* Mobile view */
+
+@media screen and (max-width: 600px) {
+
+    .calculator {
+    justify-content: center;
+    justify-items: center;
+    padding: 20px;
+    width: 90%;
+    max-width: 30rem;
+    margin: auto;
+    box-shadow: 0 5px 20px yellow;
+    background-color: black;
+    border-radius: 10%;
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px;
+    gap: 1.5rem;
+    position: relative;
+    top: 2rem;
+    
+    
+}
+.btn{
+    width: 4rem;
+    height: 5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    background-color: rgb(17, 16, 16);
+    color: white;
+    border-radius: 40px;
+
+}
+
+}
+
+@media (max-width: 320px){
+     .calculator {
+    justify-content: center;
+    justify-items: center;
+    padding: 20px;
+    width: 90%;
+    max-width: 30rem;
+    margin: auto;
+    box-shadow: 0 5px 20px yellow;
+    background-color: black;
+    border-radius: 10%;
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 5px;
+    gap: 1rem;
+    position: relative;
+    top: 1px;
+    
+    
+}
+.btn{
+    width: 4rem;
+    height: 3rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: rgb(17, 16, 16);
+    color: white;
+    border-radius: 40px;
+
+}
+
+
+}
+/* Apple Watch mobile vieew */
+
+@media (max-width: 162px){
+h1{
+    font-size: 0.5rem;
+}
+ .calculator {
+    justify-content: center;
+    justify-items: center;
+    padding: 15px;
+    width: 80%;
+    max-width: 10rem;
+    margin: auto;
+    box-shadow: 0 5px 20px yellow;
+    background-color: black;
+    border-radius: 10%;
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 5px;
+    gap: 0.4rem;
+    position: relative;
+    bottom: 10rem;
+    
+}
+.btn{
+    font-size: 0.5rem;
+    width: 1.5rem;
+    height: 0.7rem;
+}
+input{
+    display: flex;
+    justify-content: center;
+    height: 1rem;
+    width: 7rem;
+    text-align: right;
+    background-color: white;
+    border-radius: 1rem;
+    border: none, white;
+    font-size: 1rem;
+    text-align: right;
+    color: black;
+}
+#green{
+    color: green;
+    font-size: 1rem;
+}
+#red{
+    color: red;
+}
+#white{
+    color: white;
+    background-color: green;
+}
+}
